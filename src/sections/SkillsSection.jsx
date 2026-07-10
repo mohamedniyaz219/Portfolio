@@ -4,7 +4,7 @@ import { createElement } from "react";
 
 export default function SkillsSection({ skills }) {
   return (
-    <section id="skills" className="container section-full">
+    <section id="skills" className="section container">
       <SectionHeading>My Technical Skills</SectionHeading>
       <div className="skills-grid">
         {skills.map((s, idx) => (

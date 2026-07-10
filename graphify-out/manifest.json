@@ -1,0 +1,687 @@
+{
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design-system/scripts/fetch-background.py": {
+    "mtime": 1782716540.3758268,
+    "ast_hash": "3269f2ebc8024e55b65008108910f3d4",
+    "semantic_hash": "3269f2ebc8024e55b65008108910f3d4"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design-system/scripts/generate-slide.py": {
+    "mtime": 1782716540.3772075,
+    "ast_hash": "622d80cd7d9696f269e2da6b063754f7",
+    "semantic_hash": "622d80cd7d9696f269e2da6b063754f7"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design-system/scripts/search-slides.py": {
+    "mtime": 1782716540.376087,
+    "ast_hash": "bc70c45549014b579fb2a27f3acf3d2e",
+    "semantic_hash": "bc70c45549014b579fb2a27f3acf3d2e"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design-system/scripts/slide_search_core.py": {
+    "mtime": 1782716540.3755314,
+    "ast_hash": "994ab50455710fce437399e86df23286",
+    "semantic_hash": "994ab50455710fce437399e86df23286"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/scripts/cip/core.py": {
+    "mtime": 1782716540.3640108,
+    "ast_hash": "9fcf192c150e285ab6176a9bbacd475b",
+    "semantic_hash": "9fcf192c150e285ab6176a9bbacd475b"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/scripts/cip/generate.py": {
+    "mtime": 1782716540.3636615,
+    "ast_hash": "5662ddd34b366544e6541686ec9c8d22",
+    "semantic_hash": "5662ddd34b366544e6541686ec9c8d22"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/scripts/cip/render-html.py": {
+    "mtime": 1782716540.3642273,
+    "ast_hash": "6fe3ce567110811670f05f40d386b48f",
+    "semantic_hash": "6fe3ce567110811670f05f40d386b48f"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/scripts/cip/search.py": {
+    "mtime": 1782716540.364621,
+    "ast_hash": "21a63380316bd899c49302e1b9a59191",
+    "semantic_hash": "21a63380316bd899c49302e1b9a59191"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/scripts/icon/generate.py": {
+    "mtime": 1782716540.3663225,
+    "ast_hash": "b142cc490fdf8a45bcf95bfe972284df",
+    "semantic_hash": "b142cc490fdf8a45bcf95bfe972284df"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/scripts/logo/core.py": {
+    "mtime": 1782716540.3655002,
+    "ast_hash": "b8ea226dde31603e5a5e790641334055",
+    "semantic_hash": "b8ea226dde31603e5a5e790641334055"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/scripts/logo/generate.py": {
+    "mtime": 1782716540.3650708,
+    "ast_hash": "6f973ff8ea948cb774340703c8b51b54",
+    "semantic_hash": "6f973ff8ea948cb774340703c8b51b54"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/scripts/logo/search.py": {
+    "mtime": 1782716540.3658435,
+    "ast_hash": "56aa8e1e15479f304a7e4709a767c98b",
+    "semantic_hash": "56aa8e1e15479f304a7e4709a767c98b"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/scripts/shadcn_add.py": {
+    "mtime": 1782716540.3901439,
+    "ast_hash": "4eb5eb020e3b45a8f73f4a371abbdbe1",
+    "semantic_hash": "4eb5eb020e3b45a8f73f4a371abbdbe1"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/scripts/tailwind_config_gen.py": {
+    "mtime": 1782716540.3878179,
+    "ast_hash": "cafc602e66323d217188d319c9a0412e",
+    "semantic_hash": "cafc602e66323d217188d319c9a0412e"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/scripts/tests/coverage-ui.json": {
+    "mtime": 1782716540.3898451,
+    "ast_hash": "42c486def8b180c1e72b1e7b865b9607",
+    "semantic_hash": "42c486def8b180c1e72b1e7b865b9607"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/scripts/tests/test_shadcn_add.py": {
+    "mtime": 1782716540.3889859,
+    "ast_hash": "b988db86bf66d891a0d21baa71c6d27a",
+    "semantic_hash": "b988db86bf66d891a0d21baa71c6d27a"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py": {
+    "mtime": 1782716540.3893259,
+    "ast_hash": "f5d99288827b293f4b6fdb86b8b56229",
+    "semantic_hash": "f5d99288827b293f4b6fdb86b8b56229"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-ux-pro-max/data/_sync_all.py": {
+    "mtime": 1782716540.3433502,
+    "ast_hash": "c5102d726b2b4bdba1c4b7e3d5a55c52",
+    "semantic_hash": "c5102d726b2b4bdba1c4b7e3d5a55c52"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-ux-pro-max/scripts/core.py": {
+    "mtime": 1782716540.3475718,
+    "ast_hash": "3a62081a0468c9c31a681dc424f5ac62",
+    "semantic_hash": "3a62081a0468c9c31a681dc424f5ac62"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-ux-pro-max/scripts/design_system.py": {
+    "mtime": 1782716540.347221,
+    "ast_hash": "50ee7b0def50b4a1d528977e1d34dc9e",
+    "semantic_hash": "50ee7b0def50b4a1d528977e1d34dc9e"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-ux-pro-max/scripts/search.py": {
+    "mtime": 1782716540.3479517,
+    "ast_hash": "b7b23d94d34a2b59be01f709eafe220c",
+    "semantic_hash": "b7b23d94d34a2b59be01f709eafe220c"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/components.json": {
+    "mtime": 1773738593.9361537,
+    "ast_hash": "c64910a5255606d37be52552008a7143",
+    "semantic_hash": "c64910a5255606d37be52552008a7143"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/eslint.config.js": {
+    "mtime": 1768298281.2586548,
+    "ast_hash": "ea5fa9590bc5a8caf28851562aaa0b09",
+    "semantic_hash": "ea5fa9590bc5a8caf28851562aaa0b09"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/jsconfig.json": {
+    "mtime": 1773738367.9029133,
+    "ast_hash": "c96b6082ab4ccf017691880bbb8a9752",
+    "semantic_hash": "c96b6082ab4ccf017691880bbb8a9752"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/package.json": {
+    "mtime": 1773738738.0048163,
+    "ast_hash": "df7d8c80c5b58a00bbf93f791c3f9f43",
+    "semantic_hash": "df7d8c80c5b58a00bbf93f791c3f9f43"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/postcss.config.js": {
+    "mtime": 1773738739.896504,
+    "ast_hash": "fa5e7b5f72a1284a1ed115e2b636432a",
+    "semantic_hash": "fa5e7b5f72a1284a1ed115e2b636432a"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/App.jsx": {
+    "mtime": 1782716052.8531847,
+    "ast_hash": "cd7b50f53145b323e234965f43ca4ecb",
+    "semantic_hash": "cd7b50f53145b323e234965f43ca4ecb"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/AnimatedList.jsx": {
+    "mtime": 1768298281.2714808,
+    "ast_hash": "4e152ba063094791cb90b7f877200b92",
+    "semantic_hash": "4e152ba063094791cb90b7f877200b92"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/BlurText.jsx": {
+    "mtime": 1768298281.2715812,
+    "ast_hash": "4977882acb39818455425a98f3bcc3f0",
+    "semantic_hash": "4977882acb39818455425a98f3bcc3f0"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/CertificateCard.jsx": {
+    "mtime": 1773739303.073218,
+    "ast_hash": "e3f10732476aa777185ec21a7f774d88",
+    "semantic_hash": "e3f10732476aa777185ec21a7f774d88"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/ContactSection.jsx": {
+    "mtime": 1768298281.2718074,
+    "ast_hash": "2a092d63d43da3beca5d9697a43520ef",
+    "semantic_hash": "2a092d63d43da3beca5d9697a43520ef"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/ExperienceTerminal.jsx": {
+    "mtime": 1768298281.271908,
+    "ast_hash": "8d1fbd2272fc7cbd8a86df86dde9be06",
+    "semantic_hash": "8d1fbd2272fc7cbd8a86df86dde9be06"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/FadeInUp.jsx": {
+    "mtime": 1768298281.2720034,
+    "ast_hash": "b824f17fa3c68152e44578d0e68886fe",
+    "semantic_hash": "b824f17fa3c68152e44578d0e68886fe"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/Footer.jsx": {
+    "mtime": 1768298281.2720926,
+    "ast_hash": "a99660c07dc9e99351b2b8ecbdfac40c",
+    "semantic_hash": "a99660c07dc9e99351b2b8ecbdfac40c"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/InteractiveHoverButton.jsx": {
+    "mtime": 1768298281.2722008,
+    "ast_hash": "e98dadadb8a4e23ba12a8f87aaa90c31",
+    "semantic_hash": "e98dadadb8a4e23ba12a8f87aaa90c31"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/LogoLoop.jsx": {
+    "mtime": 1768298281.2723072,
+    "ast_hash": "1ae159d8e731f2a6924cc35babc36942",
+    "semantic_hash": "1ae159d8e731f2a6924cc35babc36942"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/Orb.jsx": {
+    "mtime": 1768298281.2724445,
+    "ast_hash": "3a5ab65af1dea8ae8287f1b23c11046c",
+    "semantic_hash": "3a5ab65af1dea8ae8287f1b23c11046c"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/ProfileCard.jsx": {
+    "mtime": 1773738594.4685538,
+    "ast_hash": "ff093e3f96ab9573aa625a769cec7716",
+    "semantic_hash": "ff093e3f96ab9573aa625a769cec7716"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/PublicationCard.jsx": {
+    "mtime": 1782716032.8389852,
+    "ast_hash": "24ed55312d46bd1e93576bc951e4cd44",
+    "semantic_hash": "24ed55312d46bd1e93576bc951e4cd44"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/ScrollFloat.jsx": {
+    "mtime": 1768298281.2725472,
+    "ast_hash": "aea681f33a8a5f006c0115c20c7823c1",
+    "semantic_hash": "aea681f33a8a5f006c0115c20c7823c1"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/SectionHeading.jsx": {
+    "mtime": 1768298281.272635,
+    "ast_hash": "3779aafdbd99cfad7c1693782ca3cd99",
+    "semantic_hash": "3779aafdbd99cfad7c1693782ca3cd99"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/SimpleNav.jsx": {
+    "mtime": 1782716050.806002,
+    "ast_hash": "ee8863ea4e05a0af4e0a13dbd420ec30",
+    "semantic_hash": "ee8863ea4e05a0af4e0a13dbd420ec30"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/TerminalAbout.jsx": {
+    "mtime": 1768298281.2730114,
+    "ast_hash": "75416215366361fcfa7b97f0cffa006f",
+    "semantic_hash": "75416215366361fcfa7b97f0cffa006f"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/TerminalModal.jsx": {
+    "mtime": 1768298281.2730675,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/TypewriterText.jsx": {
+    "mtime": 1768298281.2732115,
+    "ast_hash": "a437a3b1e116d96121fc52adbbe3271a",
+    "semantic_hash": "a437a3b1e116d96121fc52adbbe3271a"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/components/ui/button.jsx": {
+    "mtime": 1773738448.0534852,
+    "ast_hash": "60f20e6bedf17cd229d76b515918f5da",
+    "semantic_hash": "60f20e6bedf17cd229d76b515918f5da"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/constants/tags.js": {
+    "mtime": 1768298281.2734003,
+    "ast_hash": "9ad015241ea91920c915a7bfb3c684bd",
+    "semantic_hash": "9ad015241ea91920c915a7bfb3c684bd"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/data/certifications.js": {
+    "mtime": 1768298281.273732,
+    "ast_hash": "dd9b68b50d7b0dbf1521537167768d24",
+    "semantic_hash": "dd9b68b50d7b0dbf1521537167768d24"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/data/projects.js": {
+    "mtime": 1773735766.5807528,
+    "ast_hash": "ff8a401e2c3b16f87e0da970af28a73f",
+    "semantic_hash": "ff8a401e2c3b16f87e0da970af28a73f"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/data/publications.js": {
+    "mtime": 1782716030.7891185,
+    "ast_hash": "67a30626feac57a1c392c0c601b525a3",
+    "semantic_hash": "67a30626feac57a1c392c0c601b525a3"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/lib/utils.js": {
+    "mtime": 1773738448.0675414,
+    "ast_hash": "83545aa57e5a38a104b53d08868db698",
+    "semantic_hash": "83545aa57e5a38a104b53d08868db698"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/main.jsx": {
+    "mtime": 1768298281.2739913,
+    "ast_hash": "e13723e2574429d9a6d849727e3ff695",
+    "semantic_hash": "e13723e2574429d9a6d849727e3ff695"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/sections/AboutSection.jsx": {
+    "mtime": 1768298281.2741425,
+    "ast_hash": "f55fd7280ccca729f575bd1bb97dd57d",
+    "semantic_hash": "f55fd7280ccca729f575bd1bb97dd57d"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/sections/CertificationsSection.jsx": {
+    "mtime": 1773739303.048533,
+    "ast_hash": "b4b280d8a48e0b67d07e304d7fc126e6",
+    "semantic_hash": "b4b280d8a48e0b67d07e304d7fc126e6"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/sections/ExperienceSection.jsx": {
+    "mtime": 1768298281.274342,
+    "ast_hash": "600e6c412eaee9fbbfc0ed9665e7c2af",
+    "semantic_hash": "600e6c412eaee9fbbfc0ed9665e7c2af"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/sections/HeroSection.jsx": {
+    "mtime": 1782715693.3607147,
+    "ast_hash": "bd0c09f0d870e23813a71d64202a6855",
+    "semantic_hash": "bd0c09f0d870e23813a71d64202a6855"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/sections/ProjectsSection.jsx": {
+    "mtime": 1768298281.2745683,
+    "ast_hash": "1fe5eed230127c4d7f6a4325e6e5882f",
+    "semantic_hash": "1fe5eed230127c4d7f6a4325e6e5882f"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/sections/PublicationsSection.jsx": {
+    "mtime": 1782716034.864894,
+    "ast_hash": "ea7414acd731608a9b98db25132b2ed5",
+    "semantic_hash": "ea7414acd731608a9b98db25132b2ed5"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/sections/SkillsSection.jsx": {
+    "mtime": 1768298281.2746599,
+    "ast_hash": "aa08ce14a8ababd81df3263c537fa98b",
+    "semantic_hash": "aa08ce14a8ababd81df3263c537fa98b"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/tailwind.config.js": {
+    "mtime": 1773738367.902614,
+    "ast_hash": "42bb48a57fb94c7592e8edfe256f974e",
+    "semantic_hash": "42bb48a57fb94c7592e8edfe256f974e"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/vite.config.js": {
+    "mtime": 1773738367.9026148,
+    "ast_hash": "02fa030d45fa5de8960883c1559874f4",
+    "semantic_hash": "02fa030d45fa5de8960883c1559874f4"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/banner-design/SKILL.md": {
+    "mtime": 1782716540.3497465,
+    "ast_hash": "aaf11854e0f8233bb53282699334164e",
+    "semantic_hash": "aaf11854e0f8233bb53282699334164e"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/banner-design/references/banner-sizes-and-styles.md": {
+    "mtime": 1782716540.3494685,
+    "ast_hash": "2581cbdf098909b898471bea6adabff6",
+    "semantic_hash": "2581cbdf098909b898471bea6adabff6"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/brand/SKILL.md": {
+    "mtime": 1782716540.35634,
+    "ast_hash": "7d771c480a628d8abdd2749d1893c7ab",
+    "semantic_hash": "7d771c480a628d8abdd2749d1893c7ab"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/brand/references/approval-checklist.md": {
+    "mtime": 1782716540.3533714,
+    "ast_hash": "8cedb5a9d3ddff0d5f7d98affd1fadfc",
+    "semantic_hash": "8cedb5a9d3ddff0d5f7d98affd1fadfc"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/brand/references/asset-organization.md": {
+    "mtime": 1782716540.351253,
+    "ast_hash": "8c359aaccb0d5f5a9c0daed9128fd9e9",
+    "semantic_hash": "8c359aaccb0d5f5a9c0daed9128fd9e9"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/brand/references/brand-guideline-template.md": {
+    "mtime": 1782716540.3521538,
+    "ast_hash": "40aadbb3eb6b82efb9c933951cdfe632",
+    "semantic_hash": "40aadbb3eb6b82efb9c933951cdfe632"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/brand/references/color-palette-management.md": {
+    "mtime": 1782716540.3516686,
+    "ast_hash": "b7e3dc308cfc2e65bd94ecf85fb580e7",
+    "semantic_hash": "b7e3dc308cfc2e65bd94ecf85fb580e7"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/brand/references/consistency-checklist.md": {
+    "mtime": 1782716540.3508196,
+    "ast_hash": "e0be65fe750959b397a96d72ee939ebc",
+    "semantic_hash": "e0be65fe750959b397a96d72ee939ebc"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/brand/references/logo-usage-rules.md": {
+    "mtime": 1782716540.3539426,
+    "ast_hash": "03cb4cb2d302a9e827fceeff93b4186a",
+    "semantic_hash": "03cb4cb2d302a9e827fceeff93b4186a"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/brand/references/messaging-framework.md": {
+    "mtime": 1782716540.3541858,
+    "ast_hash": "9390c33e1c7ddb04a39528aa5872f85f",
+    "semantic_hash": "9390c33e1c7ddb04a39528aa5872f85f"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/brand/references/typography-specifications.md": {
+    "mtime": 1782716540.3529444,
+    "ast_hash": "bc5d6e2d497b8aa2d3110de1d8463276",
+    "semantic_hash": "bc5d6e2d497b8aa2d3110de1d8463276"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/brand/references/update.md": {
+    "mtime": 1782716540.351869,
+    "ast_hash": "14b943f767980c2675e19008209d9eac",
+    "semantic_hash": "14b943f767980c2675e19008209d9eac"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/brand/references/visual-identity.md": {
+    "mtime": 1782716540.353595,
+    "ast_hash": "0ada28b9a2e03da7fe50b95f3318f4de",
+    "semantic_hash": "0ada28b9a2e03da7fe50b95f3318f4de"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/brand/references/voice-framework.md": {
+    "mtime": 1782716540.3524833,
+    "ast_hash": "05b79e16c373850ea5e94e0977856dbc",
+    "semantic_hash": "05b79e16c373850ea5e94e0977856dbc"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/brand/templates/brand-guidelines-starter.md": {
+    "mtime": 1782716540.3569536,
+    "ast_hash": "f7a5da16b17f9792a93270626d97a978",
+    "semantic_hash": "f7a5da16b17f9792a93270626d97a978"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design-system/SKILL.md": {
+    "mtime": 1782716540.3777962,
+    "ast_hash": "399b2e5ffbeac0bc777882e340245be9",
+    "semantic_hash": "399b2e5ffbeac0bc777882e340245be9"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design-system/references/component-specs.md": {
+    "mtime": 1782716540.3721542,
+    "ast_hash": "4b96207671408be2dac5b13c9e31f5bd",
+    "semantic_hash": "4b96207671408be2dac5b13c9e31f5bd"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design-system/references/states-and-variants.md": {
+    "mtime": 1782716540.3739655,
+    "ast_hash": "ff0c751bff96625c6780ae076ed4558d",
+    "semantic_hash": "ff0c751bff96625c6780ae076ed4558d"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design-system/references/tailwind-integration.md": {
+    "mtime": 1782716540.3735964,
+    "ast_hash": "d111e6c9b42fc6c83e353be65f1e7380",
+    "semantic_hash": "d111e6c9b42fc6c83e353be65f1e7380"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/SKILL.md": {
+    "mtime": 1782716540.3666344,
+    "ast_hash": "d61b2326528cef1f0a8802c473840aa7",
+    "semantic_hash": "d61b2326528cef1f0a8802c473840aa7"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/banner-sizes-and-styles.md": {
+    "mtime": 1782716540.3598802,
+    "ast_hash": "2581cbdf098909b898471bea6adabff6",
+    "semantic_hash": "2581cbdf098909b898471bea6adabff6"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/cip-deliverable-guide.md": {
+    "mtime": 1782716540.3627412,
+    "ast_hash": "529d95a6ced350448cff5c2c994adaf6",
+    "semantic_hash": "529d95a6ced350448cff5c2c994adaf6"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/cip-design.md": {
+    "mtime": 1782716540.360776,
+    "ast_hash": "0c7a987fa779a7058a26b92aba5c1e8c",
+    "semantic_hash": "0c7a987fa779a7058a26b92aba5c1e8c"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/cip-prompt-engineering.md": {
+    "mtime": 1782716540.3629804,
+    "ast_hash": "71a93064bf55486c3d3bbbfa512db516",
+    "semantic_hash": "71a93064bf55486c3d3bbbfa512db516"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/cip-style-guide.md": {
+    "mtime": 1782716540.3602614,
+    "ast_hash": "45ddddcc2633526b10d3936407a37fdb",
+    "semantic_hash": "45ddddcc2633526b10d3936407a37fdb"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/design-routing.md": {
+    "mtime": 1782716540.3624473,
+    "ast_hash": "fb2836b233f4a1a538fcf515d7746d6d",
+    "semantic_hash": "fb2836b233f4a1a538fcf515d7746d6d"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/icon-design.md": {
+    "mtime": 1782716540.357916,
+    "ast_hash": "629ff5002717b909f53363f5cb1cfd28",
+    "semantic_hash": "629ff5002717b909f53363f5cb1cfd28"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/logo-color-psychology.md": {
+    "mtime": 1782716540.36008,
+    "ast_hash": "c16a5c2f71bca6dffe5be145fb8e1cb4",
+    "semantic_hash": "c16a5c2f71bca6dffe5be145fb8e1cb4"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/logo-design.md": {
+    "mtime": 1782716540.3614688,
+    "ast_hash": "ddf37c8f5fb996f86e11052bbe55e2c5",
+    "semantic_hash": "ddf37c8f5fb996f86e11052bbe55e2c5"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/logo-prompt-engineering.md": {
+    "mtime": 1782716540.359233,
+    "ast_hash": "f2efe3315b1b88e32e3a46f76f00e975",
+    "semantic_hash": "f2efe3315b1b88e32e3a46f76f00e975"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/logo-style-guide.md": {
+    "mtime": 1782716540.3612766,
+    "ast_hash": "87c13758b7b6ee686d46dd1ad444a3d0",
+    "semantic_hash": "87c13758b7b6ee686d46dd1ad444a3d0"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/slides-copywriting-formulas.md": {
+    "mtime": 1782716540.359505,
+    "ast_hash": "cc6e52e1363e4df1bb56365444dc0f64",
+    "semantic_hash": "cc6e52e1363e4df1bb56365444dc0f64"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/slides-create.md": {
+    "mtime": 1782716540.3616743,
+    "ast_hash": "0c134b4ddc19a2be22f8e378e954cf29",
+    "semantic_hash": "0c134b4ddc19a2be22f8e378e954cf29"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/slides-html-template.md": {
+    "mtime": 1782716540.3619547,
+    "ast_hash": "8240be541e1fa33ed5a1e6f3a6f56525",
+    "semantic_hash": "8240be541e1fa33ed5a1e6f3a6f56525"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/slides-layout-patterns.md": {
+    "mtime": 1782716540.3610117,
+    "ast_hash": "1fc25584d384bb44ca077016a7481109",
+    "semantic_hash": "1fc25584d384bb44ca077016a7481109"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/slides-strategies.md": {
+    "mtime": 1782716540.358855,
+    "ast_hash": "1fb116496c22dc3e9ca8a44f86b219bb",
+    "semantic_hash": "1fb116496c22dc3e9ca8a44f86b219bb"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/slides.md": {
+    "mtime": 1782716540.358155,
+    "ast_hash": "6c72659c3af2cdb7df76827cdfff8c2c",
+    "semantic_hash": "6c72659c3af2cdb7df76827cdfff8c2c"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/design/references/social-photos-design.md": {
+    "mtime": 1782716540.358518,
+    "ast_hash": "e4df69abcf5c9d57a219b0e264b699be",
+    "semantic_hash": "e4df69abcf5c9d57a219b0e264b699be"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/slides/SKILL.md": {
+    "mtime": 1782716540.383813,
+    "ast_hash": "1d017fa64446b147cb7c84f05562520f",
+    "semantic_hash": "1d017fa64446b147cb7c84f05562520f"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/slides/references/copywriting-formulas.md": {
+    "mtime": 1782716540.3834608,
+    "ast_hash": "cc6e52e1363e4df1bb56365444dc0f64",
+    "semantic_hash": "cc6e52e1363e4df1bb56365444dc0f64"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/slides/references/create.md": {
+    "mtime": 1782716540.3832083,
+    "ast_hash": "0c134b4ddc19a2be22f8e378e954cf29",
+    "semantic_hash": "0c134b4ddc19a2be22f8e378e954cf29"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/slides/references/html-template.md": {
+    "mtime": 1782716540.3826063,
+    "ast_hash": "8240be541e1fa33ed5a1e6f3a6f56525",
+    "semantic_hash": "8240be541e1fa33ed5a1e6f3a6f56525"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/slides/references/layout-patterns.md": {
+    "mtime": 1782716540.3822718,
+    "ast_hash": "1fc25584d384bb44ca077016a7481109",
+    "semantic_hash": "1fc25584d384bb44ca077016a7481109"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/slides/references/slide-strategies.md": {
+    "mtime": 1782716540.3829718,
+    "ast_hash": "1fb116496c22dc3e9ca8a44f86b219bb",
+    "semantic_hash": "1fb116496c22dc3e9ca8a44f86b219bb"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/LICENSE.txt": {
+    "mtime": 1782716540.3906891,
+    "ast_hash": "175792518e4ac015ab6696d16c4f607e",
+    "semantic_hash": "175792518e4ac015ab6696d16c4f607e"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/SKILL.md": {
+    "mtime": 1782716540.3904634,
+    "ast_hash": "28a3c5ed8e63a04595cc398a355a3b63",
+    "semantic_hash": "28a3c5ed8e63a04595cc398a355a3b63"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/references/canvas-design-system.md": {
+    "mtime": 1782716540.3873105,
+    "ast_hash": "af9125f586c5909737dab10874f0c1e2",
+    "semantic_hash": "af9125f586c5909737dab10874f0c1e2"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/references/shadcn-accessibility.md": {
+    "mtime": 1782716540.386601,
+    "ast_hash": "942f36327bb6ada5ce9a7f3d0e1877ce",
+    "semantic_hash": "942f36327bb6ada5ce9a7f3d0e1877ce"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/references/shadcn-components.md": {
+    "mtime": 1782716540.3868742,
+    "ast_hash": "e6c281ca23ac2a97aefae71f6190f915",
+    "semantic_hash": "e6c281ca23ac2a97aefae71f6190f915"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/references/shadcn-theming.md": {
+    "mtime": 1782716540.385189,
+    "ast_hash": "1c3f2a49a346f7e22e364f94c3b1d99c",
+    "semantic_hash": "1c3f2a49a346f7e22e364f94c3b1d99c"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/references/tailwind-customization.md": {
+    "mtime": 1782716540.3862712,
+    "ast_hash": "214b07281279c73713262edc92cba5c4",
+    "semantic_hash": "214b07281279c73713262edc92cba5c4"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/references/tailwind-responsive.md": {
+    "mtime": 1782716540.3858356,
+    "ast_hash": "0404b2ca094826682d24226231ff2fef",
+    "semantic_hash": "0404b2ca094826682d24226231ff2fef"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/references/tailwind-utilities.md": {
+    "mtime": 1782716540.3855011,
+    "ast_hash": "cc42c158e59165c86fc826c83862c97e",
+    "semantic_hash": "cc42c158e59165c86fc826c83862c97e"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/scripts/requirements.txt": {
+    "mtime": 1782716540.3881404,
+    "ast_hash": "56d0657c2d53f4edf30689d0c217efbb",
+    "semantic_hash": "56d0657c2d53f4edf30689d0c217efbb"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-styling/scripts/tests/requirements.txt": {
+    "mtime": 1782716540.388743,
+    "ast_hash": "d7fb3d2ea85706944ec8609949c3a851",
+    "semantic_hash": "d7fb3d2ea85706944ec8609949c3a851"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/.agents/skills/ui-ux-pro-max/SKILL.md": {
+    "mtime": 1782716540.3296793,
+    "ast_hash": "374127dbee7835aed546571f53915d34",
+    "semantic_hash": "374127dbee7835aed546571f53915d34"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/README.md": {
+    "mtime": 1768298281.2585404,
+    "ast_hash": "e20d95824c8c4ac50110ad28db2f56dd",
+    "semantic_hash": "e20d95824c8c4ac50110ad28db2f56dd"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/index.html": {
+    "mtime": 1768298281.2587645,
+    "ast_hash": "21503fc5a83f426dd8b1238fbaa8a4f2",
+    "semantic_hash": "21503fc5a83f426dd8b1238fbaa8a4f2"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/assets/Mohamed-Niyaz-A-Resume.pdf": {
+    "mtime": 1773733674.7453763,
+    "ast_hash": "eb332c51791ad53728ae9a7b545cf14c",
+    "semantic_hash": "eb332c51791ad53728ae9a7b545cf14c"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/aws.png": {
+    "mtime": 1768298281.2598984,
+    "ast_hash": "dfef35295ee64ccc5582894e625235f5",
+    "semantic_hash": "dfef35295ee64ccc5582894e625235f5"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/aws1.png": {
+    "mtime": 1768298281.260228,
+    "ast_hash": "93aeb8b2b1de99cc0f93e8808b52c7ec",
+    "semantic_hash": "93aeb8b2b1de99cc0f93e8808b52c7ec"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/galactic.png": {
+    "mtime": 1768298281.2617974,
+    "ast_hash": "2c5401f7d3888323383762e3c1e3cf84",
+    "semantic_hash": "2c5401f7d3888323383762e3c1e3cf84"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/gc1.png": {
+    "mtime": 1768298281.262152,
+    "ast_hash": "3a93cb539c3727c0c9c1362a84ecd03f",
+    "semantic_hash": "3a93cb539c3727c0c9c1362a84ecd03f"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/gc2.png": {
+    "mtime": 1768298281.2624788,
+    "ast_hash": "5b555b4ba6323c6e6cb76b9dd4a57623",
+    "semantic_hash": "5b555b4ba6323c6e6cb76b9dd4a57623"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/gc3.png": {
+    "mtime": 1768298281.262779,
+    "ast_hash": "716bd991b6055a19950123515562a8e2",
+    "semantic_hash": "716bd991b6055a19950123515562a8e2"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/gc4.png": {
+    "mtime": 1768298281.2637923,
+    "ast_hash": "edfeddbefb0f0e691ff45b01b36dda67",
+    "semantic_hash": "edfeddbefb0f0e691ff45b01b36dda67"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/ibm.png": {
+    "mtime": 1768298281.26406,
+    "ast_hash": "1bda89ed57a4a2affcfee39ff873f746",
+    "semantic_hash": "1bda89ed57a4a2affcfee39ff873f746"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/nm.png": {
+    "mtime": 1768298281.2652285,
+    "ast_hash": "5d7649b084cb2bf4c1dc27a527c92a2d",
+    "semantic_hash": "5d7649b084cb2bf4c1dc27a527c92a2d"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/skn.png": {
+    "mtime": 1768298281.2662888,
+    "ast_hash": "9005123dd53a572ce0e357919343d927",
+    "semantic_hash": "9005123dd53a572ce0e357919343d927"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/snaptap.jpeg": {
+    "mtime": 1768298281.266507,
+    "ast_hash": "88dd717ae34b7248d6e993f87002472c",
+    "semantic_hash": "88dd717ae34b7248d6e993f87002472c"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/spacedive.png": {
+    "mtime": 1768298281.2673936,
+    "ast_hash": "96301bff9fb63bcf9380bc1493203374",
+    "semantic_hash": "96301bff9fb63bcf9380bc1493203374"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/survaillance.jpeg": {
+    "mtime": 1773735744.3240514,
+    "ast_hash": "370b6b42a69d51e0a1ed8d95a4fc81f9",
+    "semantic_hash": "370b6b42a69d51e0a1ed8d95a4fc81f9"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/thozhilali.png": {
+    "mtime": 1768298281.2675912,
+    "ast_hash": "809283ebcbe1262bd29cf52404b29319",
+    "semantic_hash": "809283ebcbe1262bd29cf52404b29319"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/public/vite.svg": {
+    "mtime": 1768298281.2677155,
+    "ast_hash": "8e3a10e157f75ada21ab742c022d5430",
+    "semantic_hash": "8e3a10e157f75ada21ab742c022d5430"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/assets/logo.svg": {
+    "mtime": 1768298281.2705262,
+    "ast_hash": "c3e955778fd251710fa63ed1ffcaafb0",
+    "semantic_hash": "c3e955778fd251710fa63ed1ffcaafb0"
+  },
+  "/Users/mohamedniyaz219/Desktop/Portfolio/src/assets/react.svg": {
+    "mtime": 1768298281.2712848,
+    "ast_hash": "f0402b67b6ce880f65666bb49e841696",
+    "semantic_hash": "f0402b67b6ce880f65666bb49e841696"
+  }
+}

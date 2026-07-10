@@ -73,22 +73,73 @@ export default function HeroSection() {
         </a>
       </header>
       <div className="container hero-content">
-        <BlurText
-          text="Mohamed Niyaz"
-          delay={200}
-          animateBy="words"
-          direction="bottom"
-          className=""
-          as="h1"
+        <style>
+          {`
+            .title-mohamed {
+              position: relative;
+              z-index: 2;
+            }
+            .title-niyaz {
+              position: relative;
+              z-index: 1;
+              color: transparent;
+              -webkit-text-stroke: 0.5px var(--color-text);
+              opacity: 0;
+              /* Modern mask wipe with a subtle slide and blur */
+              animation: title-wipe-in 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+              animation-delay: 0.4s;
+            }
+            @keyframes title-wipe-in {
+              0% { 
+                opacity: 0; 
+                clip-path: inset(0 100% 0 0); 
+                transform: translateX(-20px) scale(0.98); 
+                filter: blur(4px);
+              }
+              50% {
+                opacity: 1;
+              }
+              100% { 
+                opacity: 1; 
+                clip-path: inset(0 0 0 0); 
+                transform: translateX(0) scale(1); 
+                filter: blur(0);
+              }
+            }
+          `}
+        </style>
+        <h1
           style={{
-            fontSize: "clamp(2.6rem,4vw,3.2rem)",
-            fontWeight: 550,
+            fontSize: "clamp(3.5rem, 8vw, 5.5rem)",
+            fontFamily: '"Anton", sans-serif',
+            textTransform: "uppercase",
             margin: "0 0 1rem",
-            color: "var(--color-text)",
+            display: "flex",
+            justifyContent: "center",
+            flexWrap: "wrap",
+            gap: "1rem",
+            lineHeight: 1,
+            letterSpacing: "0.02em",
+            transform: "scale(1.08, 1.15)",
           }}
-        />
+        >
+          <BlurText
+            text="Mohamed"
+            delay={200}
+            animateBy="words"
+            direction="bottom"
+            className="title-mohamed"
+            as="span"
+            style={{
+              color: "var(--color-text)",
+            }}
+          />
+          <span className="title-niyaz">
+            Niyaz
+          </span>
+        </h1>
         <TypewriterText
-          text="A final-year Software Engineering student passionate about building scalable web applications and solving complex problems."
+          text="Junior AI Engineer passionate about building AI applications and solving complex problems."
           speed={28}
           startDelay={650}
           as="p"
@@ -117,7 +168,7 @@ export default function HeroSection() {
           </FadeInUp>
           <FadeInUp delay={950}>
             <InteractiveHoverButton
-              href="https://drive.google.com/file/d/1swrM3DdHYX3GPnFjdjaTSmLYGJBCkMhi/view?usp=sharing"
+              href="https://drive.google.com/file/d/1faF__rorwPHlp8mES2Y95bZ7ghOkfIqS/view?usp=sharing"
               variant="outline"
               target="_blank"
               rel="noopener noreferrer"

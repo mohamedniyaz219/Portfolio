@@ -28,13 +28,16 @@ import {
 } from "react-icons/si";
 import { tagIconMap, tagColorMap } from "./constants/tags.js";
 import { projects } from "./data/projects.js";
+import { publications } from "./data/publications.js";
 import { certifications } from "./data/certifications.js";
 import HeroSection from "./sections/HeroSection.jsx";
 import AboutSection from "./sections/AboutSection.jsx";
 import SkillsSection from "./sections/SkillsSection.jsx";
 import ExperienceSection from "./sections/ExperienceSection.jsx";
 import ProjectsSection from "./sections/ProjectsSection.jsx";
+import PublicationsSection from "./sections/PublicationsSection.jsx";
 import CertificationsSection from "./sections/CertificationsSection.jsx";
+import WorksSection from "./sections/WorksSection.jsx";
 import Footer from "./components/Footer.jsx";
 
 function App() {
@@ -206,11 +209,13 @@ function App() {
         onClose={closeExp}
         exp={experiences[openExpIdx] || {}}
       />
+      <WorksSection />
       <ProjectsSection
         projects={projects}
         tagIconMap={tagIconMap}
         tagColorMap={tagColorMap}
       />
+      <PublicationsSection publications={publications} />
       <CertificationsSection certifications={certifications} />
       <ContactSection />
 

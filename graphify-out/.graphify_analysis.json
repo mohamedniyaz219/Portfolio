@@ -1,0 +1,1328 @@
+{
+  "communities": {
+    "0": [
+      "agents_skills_ui_styling_scripts_tailwind_config_gen_py_bool",
+      "agents_skills_ui_styling_scripts_tailwind_config_gen_py_int",
+      "agents_skills_ui_styling_scripts_tailwind_config_gen_py_path",
+      "agents_skills_ui_styling_scripts_tailwind_config_gen_py_str",
+      "any",
+      "scripts_tailwind_config_gen",
+      "scripts_tailwind_config_gen_main",
+      "scripts_tailwind_config_gen_rationale_123",
+      "scripts_tailwind_config_gen_rationale_136",
+      "scripts_tailwind_config_gen_rationale_149",
+      "scripts_tailwind_config_gen_rationale_162",
+      "scripts_tailwind_config_gen_rationale_174",
+      "scripts_tailwind_config_gen_rationale_192",
+      "scripts_tailwind_config_gen_rationale_203",
+      "scripts_tailwind_config_gen_rationale_224",
+      "scripts_tailwind_config_gen_rationale_23",
+      "scripts_tailwind_config_gen_rationale_239",
+      "scripts_tailwind_config_gen_rationale_260",
+      "scripts_tailwind_config_gen_rationale_268",
+      "scripts_tailwind_config_gen_rationale_285",
+      "scripts_tailwind_config_gen_rationale_31",
+      "scripts_tailwind_config_gen_rationale_45",
+      "scripts_tailwind_config_gen_rationale_50",
+      "scripts_tailwind_config_gen_rationale_61",
+      "scripts_tailwind_config_gen_rationale_84",
+      "scripts_tailwind_config_gen_rationale_97",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_add_breakpoints",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_add_color_palette",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_add_colors",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_add_fonts",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_add_plugins",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_add_spacing",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_base_config",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_default_content_paths",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_default_output_path",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_format_plugins",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_generate_config_string",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_generate_javascript",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_generate_typescript",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_indent_json",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_init",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_recommend_plugins",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_validate_config",
+      "scripts_tailwind_config_gen_tailwindconfiggenerator_write_config"
+    ],
+    "1": [
+      "agents_skills_ui_ux_pro_max_scripts_design_system_py_bool",
+      "agents_skills_ui_ux_pro_max_scripts_design_system_py_int",
+      "agents_skills_ui_ux_pro_max_scripts_design_system_py_str",
+      "scripts_design_system",
+      "scripts_design_system_ansi_ljust",
+      "scripts_design_system_designsystemgenerator",
+      "scripts_design_system_designsystemgenerator_apply_reasoning",
+      "scripts_design_system_designsystemgenerator_extract_results",
+      "scripts_design_system_designsystemgenerator_find_reasoning_rule",
+      "scripts_design_system_designsystemgenerator_generate",
+      "scripts_design_system_designsystemgenerator_init",
+      "scripts_design_system_designsystemgenerator_load_reasoning",
+      "scripts_design_system_designsystemgenerator_multi_domain_search",
+      "scripts_design_system_designsystemgenerator_select_best_match",
+      "scripts_design_system_detect_page_type",
+      "scripts_design_system_format_ascii_box",
+      "scripts_design_system_format_markdown",
+      "scripts_design_system_format_master_md",
+      "scripts_design_system_format_page_override_md",
+      "scripts_design_system_generate_design_system",
+      "scripts_design_system_generate_intelligent_overrides",
+      "scripts_design_system_hex_to_ansi",
+      "scripts_design_system_persist_design_system",
+      "scripts_design_system_rationale_1005",
+      "scripts_design_system_rationale_1111",
+      "scripts_design_system_rationale_131",
+      "scripts_design_system_rationale_168",
+      "scripts_design_system_rationale_172",
+      "scripts_design_system_rationale_262",
+      "scripts_design_system_rationale_276",
+      "scripts_design_system_rationale_284",
+      "scripts_design_system_rationale_291",
+      "scripts_design_system_rationale_431",
+      "scripts_design_system_rationale_46",
+      "scripts_design_system_rationale_52",
+      "scripts_design_system_rationale_542",
+      "scripts_design_system_rationale_570",
+      "scripts_design_system_rationale_60",
+      "scripts_design_system_rationale_622",
+      "scripts_design_system_rationale_73",
+      "scripts_design_system_rationale_896",
+      "scripts_design_system_rationale_97",
+      "scripts_design_system_section_header"
+    ],
+    "2": [
+      "scripts_search_slides",
+      "scripts_search_slides_format_context",
+      "scripts_search_slides_format_result",
+      "scripts_search_slides_main",
+      "scripts_search_slides_rationale_18",
+      "scripts_search_slides_rationale_65",
+      "scripts_slide_search_core",
+      "scripts_slide_search_core_bm25",
+      "scripts_slide_search_core_bm25_fit",
+      "scripts_slide_search_core_bm25_init",
+      "scripts_slide_search_core_bm25_score",
+      "scripts_slide_search_core_bm25_tokenize",
+      "scripts_slide_search_core_calculate_pattern_break",
+      "scripts_slide_search_core_detect_domain",
+      "scripts_slide_search_core_get_background_config",
+      "scripts_slide_search_core_get_color_for_emotion",
+      "scripts_slide_search_core_get_layout_for_goal",
+      "scripts_slide_search_core_get_typography_for_slide",
+      "scripts_slide_search_core_load_csv",
+      "scripts_slide_search_core_load_decision_csv",
+      "scripts_slide_search_core_rationale_108",
+      "scripts_slide_search_core_rationale_114",
+      "scripts_slide_search_core_rationale_139",
+      "scripts_slide_search_core_rationale_159",
+      "scripts_slide_search_core_rationale_181",
+      "scripts_slide_search_core_rationale_216",
+      "scripts_slide_search_core_rationale_230",
+      "scripts_slide_search_core_rationale_248",
+      "scripts_slide_search_core_rationale_284",
+      "scripts_slide_search_core_rationale_293",
+      "scripts_slide_search_core_rationale_302",
+      "scripts_slide_search_core_rationale_326",
+      "scripts_slide_search_core_rationale_353",
+      "scripts_slide_search_core_rationale_45",
+      "scripts_slide_search_core_rationale_58",
+      "scripts_slide_search_core_rationale_63",
+      "scripts_slide_search_core_rationale_82",
+      "scripts_slide_search_core_search",
+      "scripts_slide_search_core_search_all",
+      "scripts_slide_search_core_search_csv",
+      "scripts_slide_search_core_search_with_context",
+      "scripts_slide_search_core_should_use_full_bleed"
+    ],
+    "3": [
+      "package",
+      "package_dependencies",
+      "package_dependencies_class_variance_authority",
+      "package_dependencies_clsx",
+      "package_dependencies_fontsource_variable_geist",
+      "package_dependencies_framer_motion",
+      "package_dependencies_gsap",
+      "package_dependencies_lottiefiles_dotlottie_react",
+      "package_dependencies_lucide_react",
+      "package_dependencies_ogl",
+      "package_dependencies_radix_ui",
+      "package_dependencies_react",
+      "package_dependencies_react_dom",
+      "package_dependencies_react_icons",
+      "package_dependencies_shadcn",
+      "package_dependencies_tailwind_merge",
+      "package_dependencies_tw_animate_css",
+      "package_devdependencies",
+      "package_devdependencies_autoprefixer",
+      "package_devdependencies_eslint",
+      "package_devdependencies_eslint_js",
+      "package_devdependencies_eslint_plugin_react_hooks",
+      "package_devdependencies_eslint_plugin_react_refresh",
+      "package_devdependencies_globals",
+      "package_devdependencies_postcss",
+      "package_devdependencies_tailwindcss",
+      "package_devdependencies_tailwindcss_postcss",
+      "package_devdependencies_types_react",
+      "package_devdependencies_types_react_dom",
+      "package_devdependencies_vite",
+      "package_devdependencies_vitejs_plugin_react",
+      "package_name",
+      "package_private",
+      "package_scripts",
+      "package_scripts_build",
+      "package_scripts_dev",
+      "package_scripts_lint",
+      "package_scripts_preview",
+      "package_type",
+      "package_version"
+    ],
+    "4": [
+      "cip_core",
+      "cip_core_bm25",
+      "cip_core_bm25_fit",
+      "cip_core_bm25_init",
+      "cip_core_bm25_score",
+      "cip_core_bm25_tokenize",
+      "cip_core_detect_domain",
+      "cip_core_get_cip_brief",
+      "cip_core_load_csv",
+      "cip_core_rationale_106",
+      "cip_core_rationale_112",
+      "cip_core_rationale_137",
+      "cip_core_rationale_153",
+      "cip_core_rationale_175",
+      "cip_core_rationale_185",
+      "cip_core_rationale_43",
+      "cip_core_rationale_56",
+      "cip_core_rationale_61",
+      "cip_core_rationale_80",
+      "cip_core_search",
+      "cip_core_search_all",
+      "cip_core_search_csv",
+      "cip_render_html",
+      "cip_render_html_generate_html",
+      "cip_render_html_get_deliverable_info",
+      "cip_render_html_get_image_base64",
+      "cip_render_html_main",
+      "cip_render_html_rationale_100",
+      "cip_render_html_rationale_110",
+      "cip_render_html_rationale_125",
+      "cip_search",
+      "cip_search_format_brief",
+      "cip_search_format_results",
+      "cip_search_main",
+      "cip_search_rationale_18",
+      "cip_search_rationale_33"
+    ],
+    "5": [
+      "tests_coverage_ui_functions_tailwindconfiggenerator_add_breakpoints",
+      "tests_coverage_ui_functions_tailwindconfiggenerator_add_color_palette",
+      "tests_coverage_ui_functions_tailwindconfiggenerator_add_fonts",
+      "tests_coverage_ui_functions_tailwindconfiggenerator_base_config",
+      "tests_coverage_ui_functions_tailwindconfiggenerator_default_output_path",
+      "tests_coverage_ui_summary_covered_lines",
+      "tests_coverage_ui_tailwind_config_gen_py_functions",
+      "tests_coverage_ui_tailwindconfiggenerator_add_breakpoints_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_breakpoints_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_breakpoints_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_breakpoints_summary",
+      "tests_coverage_ui_tailwindconfiggenerator_add_color_palette_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_color_palette_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_color_palette_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_color_palette_summary",
+      "tests_coverage_ui_tailwindconfiggenerator_add_fonts_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_fonts_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_fonts_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_fonts_summary",
+      "tests_coverage_ui_tailwindconfiggenerator_base_config_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_base_config_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_base_config_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_base_config_summary",
+      "tests_coverage_ui_tailwindconfiggenerator_default_output_path_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_default_output_path_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_default_output_path_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_default_output_path_summary"
+    ],
+    "6": [
+      "components",
+      "components_aliases",
+      "components_aliases_components",
+      "components_aliases_hooks",
+      "components_aliases_lib",
+      "components_aliases_ui",
+      "components_aliases_utils",
+      "components_iconlibrary",
+      "components_menuaccent",
+      "components_menucolor",
+      "components_registries",
+      "components_registries_react_bits",
+      "components_rsc",
+      "components_rtl",
+      "components_schema",
+      "components_style",
+      "components_tailwind",
+      "components_tailwind_basecolor",
+      "components_tailwind_config",
+      "components_tailwind_css",
+      "components_tailwind_cssvariables",
+      "components_tailwind_prefix",
+      "components_tsx"
+    ],
+    "7": [
+      "agents_skills_ui_styling_scripts_shadcn_add_py_bool",
+      "agents_skills_ui_styling_scripts_shadcn_add_py_path",
+      "agents_skills_ui_styling_scripts_shadcn_add_py_str",
+      "scripts_shadcn_add",
+      "scripts_shadcn_add_main",
+      "scripts_shadcn_add_rationale_147",
+      "scripts_shadcn_add_rationale_18",
+      "scripts_shadcn_add_rationale_193",
+      "scripts_shadcn_add_rationale_21",
+      "scripts_shadcn_add_rationale_33",
+      "scripts_shadcn_add_rationale_42",
+      "scripts_shadcn_add_rationale_68",
+      "scripts_shadcn_add_rationale_84",
+      "scripts_shadcn_add_shadcninstaller",
+      "scripts_shadcn_add_shadcninstaller_add_all_components",
+      "scripts_shadcn_add_shadcninstaller_add_components",
+      "scripts_shadcn_add_shadcninstaller_check_shadcn_config",
+      "scripts_shadcn_add_shadcninstaller_get_installed_components",
+      "scripts_shadcn_add_shadcninstaller_get_shadcn_version",
+      "scripts_shadcn_add_shadcninstaller_init",
+      "scripts_shadcn_add_shadcninstaller_list_installed"
+    ],
+    "8": [
+      "tests_coverage_ui_files_tests_test_shadcn_add_py",
+      "tests_coverage_ui_functions_testshadcninstaller_test_add_components_no_config",
+      "tests_coverage_ui_functions_testshadcninstaller_test_add_components_with_overwrite",
+      "tests_coverage_ui_functions_testshadcninstaller_test_init_default_project_root",
+      "tests_coverage_ui_tests_test_shadcn_add_py_excluded_lines",
+      "tests_coverage_ui_tests_test_shadcn_add_py_executed_lines",
+      "tests_coverage_ui_tests_test_shadcn_add_py_functions",
+      "tests_coverage_ui_tests_test_shadcn_add_py_missing_lines",
+      "tests_coverage_ui_tests_test_shadcn_add_py_summary",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_no_config_excluded_lines",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_no_config_executed_lines",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_no_config_missing_lines",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_no_config_summary",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_with_overwrite_excluded_lines",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_with_overwrite_executed_lines",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_with_overwrite_missing_lines",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_with_overwrite_summary",
+      "tests_coverage_ui_testshadcninstaller_test_init_default_project_root_excluded_lines",
+      "tests_coverage_ui_testshadcninstaller_test_init_default_project_root_executed_lines",
+      "tests_coverage_ui_testshadcninstaller_test_init_default_project_root_missing_lines",
+      "tests_coverage_ui_testshadcninstaller_test_init_default_project_root_summary"
+    ],
+    "9": [
+      "logo_core",
+      "logo_core_bm25",
+      "logo_core_bm25_fit",
+      "logo_core_bm25_init",
+      "logo_core_bm25_score",
+      "logo_core_bm25_tokenize",
+      "logo_core_detect_domain",
+      "logo_core_load_csv",
+      "logo_core_rationale_101",
+      "logo_core_rationale_107",
+      "logo_core_rationale_132",
+      "logo_core_rationale_147",
+      "logo_core_rationale_169",
+      "logo_core_rationale_38",
+      "logo_core_rationale_51",
+      "logo_core_rationale_56",
+      "logo_core_rationale_75",
+      "logo_core_search",
+      "logo_core_search_all",
+      "logo_core_search_csv"
+    ],
+    "10": [
+      "scripts_core",
+      "scripts_core_bm25",
+      "scripts_core_bm25_fit",
+      "scripts_core_bm25_init",
+      "scripts_core_bm25_score",
+      "scripts_core_bm25_tokenize",
+      "scripts_core_detect_domain",
+      "scripts_core_load_csv",
+      "scripts_core_rationale_111",
+      "scripts_core_rationale_124",
+      "scripts_core_rationale_129",
+      "scripts_core_rationale_148",
+      "scripts_core_rationale_174",
+      "scripts_core_rationale_180",
+      "scripts_core_rationale_205",
+      "scripts_core_rationale_228",
+      "scripts_core_rationale_250",
+      "scripts_core_search",
+      "scripts_core_search_csv",
+      "scripts_core_search_stack"
+    ],
+    "11": [
+      "scripts_generate_slide",
+      "scripts_generate_slide_e",
+      "scripts_generate_slide_generate_chart_slide",
+      "scripts_generate_slide_generate_cta_slide",
+      "scripts_generate_slide_generate_deck",
+      "scripts_generate_slide_generate_metrics_slide",
+      "scripts_generate_slide_generate_problem_slide",
+      "scripts_generate_slide_generate_solution_slide",
+      "scripts_generate_slide_generate_testimonial_slide",
+      "scripts_generate_slide_generate_title_slide",
+      "scripts_generate_slide_main",
+      "scripts_generate_slide_rationale_17",
+      "scripts_generate_slide_rationale_22",
+      "scripts_generate_slide_rationale_429",
+      "scripts_generate_slide_rationale_448",
+      "scripts_generate_slide_rationale_479",
+      "scripts_generate_slide_rationale_524",
+      "scripts_generate_slide_rationale_555",
+      "scripts_generate_slide_rationale_638",
+      "scripts_generate_slide_safe_url"
+    ],
+    "12": [
+      "agents_skills_design_system_scripts_fetch_background_py_str",
+      "scripts_fetch_background",
+      "scripts_fetch_background_generate_css_for_background",
+      "scripts_fetch_background_get_background_image",
+      "scripts_fetch_background_get_curated_images",
+      "scripts_fetch_background_get_overlay_css",
+      "scripts_fetch_background_get_pexels_search_url",
+      "scripts_fetch_background_load_backgrounds_config",
+      "scripts_fetch_background_load_brand_colors",
+      "scripts_fetch_background_main",
+      "scripts_fetch_background_rationale_117",
+      "scripts_fetch_background_rationale_130",
+      "scripts_fetch_background_rationale_190",
+      "scripts_fetch_background_rationale_195",
+      "scripts_fetch_background_rationale_201",
+      "scripts_fetch_background_rationale_21",
+      "scripts_fetch_background_rationale_239",
+      "scripts_fetch_background_rationale_40",
+      "scripts_fetch_background_resolve_token_reference"
+    ],
+    "13": [
+      "tests_coverage_ui_functions_main",
+      "tests_coverage_ui_functions_shadcninstaller_add_all_components",
+      "tests_coverage_ui_functions_shadcninstaller_get_installed_components",
+      "tests_coverage_ui_main_excluded_lines",
+      "tests_coverage_ui_main_executed_lines",
+      "tests_coverage_ui_main_missing_lines",
+      "tests_coverage_ui_main_summary",
+      "tests_coverage_ui_shadcn_add_py_functions",
+      "tests_coverage_ui_shadcninstaller_add_all_components_excluded_lines",
+      "tests_coverage_ui_shadcninstaller_add_all_components_executed_lines",
+      "tests_coverage_ui_shadcninstaller_add_all_components_missing_lines",
+      "tests_coverage_ui_shadcninstaller_add_all_components_summary",
+      "tests_coverage_ui_shadcninstaller_get_installed_components_excluded_lines",
+      "tests_coverage_ui_shadcninstaller_get_installed_components_executed_lines",
+      "tests_coverage_ui_shadcninstaller_get_installed_components_missing_lines",
+      "tests_coverage_ui_shadcninstaller_get_installed_components_summary",
+      "tests_coverage_ui_summary_percent_covered"
+    ],
+    "14": [
+      "components_experienceterminal",
+      "components_experienceterminal_experienceterminal",
+      "components_footer",
+      "components_footer_footer",
+      "constants_tags",
+      "constants_tags_tagcolormap",
+      "constants_tags_tagiconmap",
+      "data_certifications",
+      "data_certifications_certifications",
+      "data_projects",
+      "data_projects_projects",
+      "data_publications",
+      "data_publications_publications",
+      "src_app",
+      "src_app_app",
+      "src_main"
+    ],
+    "15": [
+      "icon_generate",
+      "icon_generate_apply_color",
+      "icon_generate_apply_viewbox_size",
+      "icon_generate_extract_svgs",
+      "icon_generate_generate_batch",
+      "icon_generate_generate_icon",
+      "icon_generate_generate_sizes",
+      "icon_generate_load_env",
+      "icon_generate_main",
+      "icon_generate_rationale_129",
+      "icon_generate_rationale_167",
+      "icon_generate_rationale_178",
+      "icon_generate_rationale_191",
+      "icon_generate_rationale_28",
+      "icon_generate_rationale_288",
+      "icon_generate_rationale_372"
+    ],
+    "16": [
+      "cip_generate",
+      "cip_generate_build_cip_prompt",
+      "cip_generate_check_logo_required",
+      "cip_generate_generate_cip_set",
+      "cip_generate_generate_with_nano_banana",
+      "cip_generate_load_env",
+      "cip_generate_load_logo_image",
+      "cip_generate_main",
+      "cip_generate_rationale_187",
+      "cip_generate_rationale_287",
+      "cip_generate_rationale_342",
+      "cip_generate_rationale_37",
+      "cip_generate_rationale_70",
+      "cip_generate_rationale_90"
+    ],
+    "17": [
+      "data_sync_all",
+      "data_sync_all_blend",
+      "data_sync_all_derive_row",
+      "data_sync_all_derive_ui_reasoning",
+      "data_sync_all_h2r",
+      "data_sync_all_is_dark",
+      "data_sync_all_lum",
+      "data_sync_all_on_color",
+      "data_sync_all_r2h",
+      "data_sync_all_rationale_251",
+      "data_sync_all_rationale_43",
+      "data_sync_all_rebuild_colors",
+      "data_sync_all_rebuild_ui_reasoning",
+      "data_sync_all_shift"
+    ],
+    "18": [
+      "agents_skills_ui_styling_scripts_tests_test_tailwind_config_gen_py_str",
+      "tests_test_tailwind_config_gen",
+      "tests_test_tailwind_config_gen_rationale_1",
+      "tests_test_tailwind_config_gen_rationale_342",
+      "tests_test_tailwind_config_gen_rationale_357",
+      "tests_test_tailwind_config_gen_rationale_364",
+      "tests_test_tailwind_config_gen_rationale_376",
+      "tests_test_tailwind_config_gen_strip_to_object",
+      "tests_test_tailwind_config_gen_testgeneratedconfigisvalidjs",
+      "tests_test_tailwind_config_gen_testgeneratedconfigisvalidjs_test_node_check_parses_generated_config",
+      "tests_test_tailwind_config_gen_testgeneratedconfigisvalidjs_test_property_before_plugins_is_comma_terminated"
+    ],
+    "19": [
+      "tests_coverage_ui_classes_shadcninstaller",
+      "tests_coverage_ui_files_shadcn_add_py",
+      "tests_coverage_ui_shadcn_add_py_classes",
+      "tests_coverage_ui_shadcn_add_py_excluded_lines",
+      "tests_coverage_ui_shadcn_add_py_executed_lines",
+      "tests_coverage_ui_shadcn_add_py_missing_lines",
+      "tests_coverage_ui_shadcn_add_py_summary",
+      "tests_coverage_ui_shadcninstaller_excluded_lines",
+      "tests_coverage_ui_shadcninstaller_executed_lines",
+      "tests_coverage_ui_shadcninstaller_missing_lines",
+      "tests_coverage_ui_shadcninstaller_summary"
+    ],
+    "20": [
+      "tests_coverage_ui_classes_tailwindconfiggenerator",
+      "tests_coverage_ui_files_tailwind_config_gen_py",
+      "tests_coverage_ui_tailwind_config_gen_py_classes",
+      "tests_coverage_ui_tailwind_config_gen_py_excluded_lines",
+      "tests_coverage_ui_tailwind_config_gen_py_executed_lines",
+      "tests_coverage_ui_tailwind_config_gen_py_missing_lines",
+      "tests_coverage_ui_tailwind_config_gen_py_summary",
+      "tests_coverage_ui_tailwindconfiggenerator_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_summary"
+    ],
+    "21": [
+      "tests_coverage_ui_functions_shadcninstaller_add_components",
+      "tests_coverage_ui_functions_tailwindconfiggenerator_add_colors",
+      "tests_coverage_ui_shadcninstaller_add_components_excluded_lines",
+      "tests_coverage_ui_shadcninstaller_add_components_executed_lines",
+      "tests_coverage_ui_shadcninstaller_add_components_missing_lines",
+      "tests_coverage_ui_shadcninstaller_add_components_summary",
+      "tests_coverage_ui_summary_num_statements",
+      "tests_coverage_ui_tailwindconfiggenerator_add_colors_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_colors_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_colors_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_colors_summary"
+    ],
+    "22": [
+      "tests_coverage_ui_functions_shadcninstaller_check_shadcn_config",
+      "tests_coverage_ui_functions_tailwindconfiggenerator_write_config",
+      "tests_coverage_ui_shadcninstaller_check_shadcn_config_excluded_lines",
+      "tests_coverage_ui_shadcninstaller_check_shadcn_config_executed_lines",
+      "tests_coverage_ui_shadcninstaller_check_shadcn_config_missing_lines",
+      "tests_coverage_ui_shadcninstaller_check_shadcn_config_summary",
+      "tests_coverage_ui_summary_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_write_config_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_write_config_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_write_config_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_write_config_summary"
+    ],
+    "23": [
+      "tests_coverage_ui_functions_shadcninstaller_init",
+      "tests_coverage_ui_functions_tailwindconfiggenerator_add_plugins",
+      "tests_coverage_ui_shadcninstaller_init_excluded_lines",
+      "tests_coverage_ui_shadcninstaller_init_executed_lines",
+      "tests_coverage_ui_shadcninstaller_init_missing_lines",
+      "tests_coverage_ui_shadcninstaller_init_summary",
+      "tests_coverage_ui_summary_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_plugins_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_plugins_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_plugins_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_plugins_summary"
+    ],
+    "24": [
+      "tests_coverage_ui_functions_shadcninstaller_list_installed",
+      "tests_coverage_ui_functions_testshadcninstaller_temp_project",
+      "tests_coverage_ui_shadcninstaller_list_installed_excluded_lines",
+      "tests_coverage_ui_shadcninstaller_list_installed_executed_lines",
+      "tests_coverage_ui_shadcninstaller_list_installed_missing_lines",
+      "tests_coverage_ui_shadcninstaller_list_installed_summary",
+      "tests_coverage_ui_summary_percent_covered_display",
+      "tests_coverage_ui_testshadcninstaller_temp_project_excluded_lines",
+      "tests_coverage_ui_testshadcninstaller_temp_project_executed_lines",
+      "tests_coverage_ui_testshadcninstaller_temp_project_missing_lines",
+      "tests_coverage_ui_testshadcninstaller_temp_project_summary"
+    ],
+    "25": [
+      "components_blurtext",
+      "components_blurtext_blurtext",
+      "components_interactivehoverbutton",
+      "components_interactivehoverbutton_interactivehoverbutton",
+      "components_orb",
+      "components_orb_orb",
+      "components_typewritertext",
+      "components_typewritertext_typewritertext",
+      "sections_herosection",
+      "sections_herosection_herosection"
+    ],
+    "26": [
+      "components_certificatecard",
+      "components_certificatecard_certificatecard",
+      "components_contactsection",
+      "components_contactsection_contactsection",
+      "components_scrollfloat",
+      "components_scrollfloat_scrollfloat",
+      "components_sectionheading",
+      "components_sectionheading_sectionheading",
+      "sections_certificationssection",
+      "sections_certificationssection_certificationssection"
+    ],
+    "27": [
+      "logo_generate",
+      "logo_generate_enhance_prompt",
+      "logo_generate_generate_batch",
+      "logo_generate_generate_logo",
+      "logo_generate_load_env",
+      "logo_generate_main",
+      "logo_generate_rationale_120",
+      "logo_generate_rationale_138",
+      "logo_generate_rationale_231",
+      "logo_generate_rationale_30"
+    ],
+    "28": [
+      "tests_test_tailwind_config_gen_rationale_17",
+      "tests_test_tailwind_config_gen_rationale_182",
+      "tests_test_tailwind_config_gen_rationale_42",
+      "tests_test_tailwind_config_gen_rationale_72",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_add_plugins",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_default_content_paths_nextjs",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_default_output_path_javascript",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_recommend_plugins"
+    ],
+    "29": [
+      "tests_coverage_ui",
+      "tests_coverage_ui_files",
+      "tests_coverage_ui_meta",
+      "tests_coverage_ui_meta_branch_coverage",
+      "tests_coverage_ui_meta_format",
+      "tests_coverage_ui_meta_show_contexts",
+      "tests_coverage_ui_meta_timestamp",
+      "tests_coverage_ui_meta_version"
+    ],
+    "30": [
+      "tests_test_shadcn_add",
+      "tests_test_shadcn_add_rationale_1",
+      "tests_test_shadcn_add_rationale_124",
+      "tests_test_shadcn_add_rationale_18",
+      "tests_test_shadcn_add_rationale_182",
+      "tests_test_shadcn_add_testshadcninstaller",
+      "tests_test_shadcn_add_testshadcninstaller_test_add_components_subprocess_error",
+      "tests_test_shadcn_add_testshadcninstaller_test_add_components_with_overwrite"
+    ],
+    "31": [
+      "components_animatedlist",
+      "components_animatedlist_animateditem",
+      "components_animatedlist_animatedlist",
+      "components_logoloop",
+      "components_logoloop_logoloop",
+      "sections_experiencesection",
+      "sections_experiencesection_experiencesection"
+    ],
+    "32": [
+      "components_profilecard",
+      "components_profilecard_adjust",
+      "components_profilecard_animation_config",
+      "components_profilecard_clamp",
+      "components_profilecard_profilecard",
+      "components_profilecard_profilecardcomponent",
+      "components_profilecard_round"
+    ],
+    "33": [
+      "components_fadeinup",
+      "components_fadeinup_fadeinup",
+      "sections_projectssection",
+      "sections_projectssection_projectssection",
+      "sections_skillssection",
+      "sections_skillssection_skillssection"
+    ],
+    "34": [
+      "components_terminalabout",
+      "components_terminalabout_terminalabout",
+      "components_terminalabout_typeline",
+      "sections_aboutsection",
+      "sections_aboutsection_aboutsection"
+    ],
+    "35": [
+      "jsconfig",
+      "jsconfig_compileroptions",
+      "jsconfig_compileroptions_baseurl",
+      "jsconfig_compileroptions_paths",
+      "jsconfig_paths"
+    ],
+    "36": [
+      "lib_utils",
+      "lib_utils_cn",
+      "ui_button",
+      "ui_button_button",
+      "ui_button_buttonvariants"
+    ],
+    "37": [
+      "logo_search",
+      "logo_search_format_output",
+      "logo_search_generate_design_brief",
+      "logo_search_rationale_16",
+      "logo_search_rationale_38"
+    ],
+    "38": [
+      "tests_coverage_ui_functions_tailwindconfiggenerator_add_spacing",
+      "tests_coverage_ui_tailwindconfiggenerator_add_spacing_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_spacing_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_spacing_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_add_spacing_summary"
+    ],
+    "39": [
+      "tests_coverage_ui_functions_tailwindconfiggenerator_default_content_paths",
+      "tests_coverage_ui_tailwindconfiggenerator_default_content_paths_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_default_content_paths_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_default_content_paths_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_default_content_paths_summary"
+    ],
+    "40": [
+      "tests_coverage_ui_functions_tailwindconfiggenerator_format_plugins",
+      "tests_coverage_ui_tailwindconfiggenerator_format_plugins_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_format_plugins_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_format_plugins_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_format_plugins_summary"
+    ],
+    "41": [
+      "tests_coverage_ui_functions_tailwindconfiggenerator_generate_config_string",
+      "tests_coverage_ui_tailwindconfiggenerator_generate_config_string_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_generate_config_string_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_generate_config_string_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_generate_config_string_summary"
+    ],
+    "42": [
+      "tests_coverage_ui_functions_tailwindconfiggenerator_generate_javascript",
+      "tests_coverage_ui_tailwindconfiggenerator_generate_javascript_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_generate_javascript_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_generate_javascript_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_generate_javascript_summary"
+    ],
+    "43": [
+      "tests_coverage_ui_functions_tailwindconfiggenerator_generate_typescript",
+      "tests_coverage_ui_tailwindconfiggenerator_generate_typescript_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_generate_typescript_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_generate_typescript_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_generate_typescript_summary"
+    ],
+    "44": [
+      "tests_coverage_ui_functions_tailwindconfiggenerator_indent_json",
+      "tests_coverage_ui_tailwindconfiggenerator_indent_json_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_indent_json_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_indent_json_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_indent_json_summary"
+    ],
+    "45": [
+      "tests_coverage_ui_functions_tailwindconfiggenerator_init",
+      "tests_coverage_ui_tailwindconfiggenerator_init_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_init_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_init_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_init_summary"
+    ],
+    "46": [
+      "tests_coverage_ui_functions_tailwindconfiggenerator_recommend_plugins",
+      "tests_coverage_ui_tailwindconfiggenerator_recommend_plugins_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_recommend_plugins_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_recommend_plugins_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_recommend_plugins_summary"
+    ],
+    "47": [
+      "tests_coverage_ui_functions_tailwindconfiggenerator_validate_config",
+      "tests_coverage_ui_tailwindconfiggenerator_validate_config_excluded_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_validate_config_executed_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_validate_config_missing_lines",
+      "tests_coverage_ui_tailwindconfiggenerator_validate_config_summary"
+    ],
+    "48": [
+      "tests_coverage_ui_functions_testshadcninstaller_test_add_components_already_installed",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_already_installed_excluded_lines",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_already_installed_executed_lines",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_already_installed_missing_lines",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_already_installed_summary"
+    ],
+    "49": [
+      "tests_coverage_ui_functions_testshadcninstaller_test_add_components_no_components",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_no_components_excluded_lines",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_no_components_executed_lines",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_no_components_missing_lines",
+      "tests_coverage_ui_testshadcninstaller_test_add_components_no_components_summary"
+    ],
+    "50": [
+      "tests_coverage_ui_functions_testshadcninstaller_test_check_shadcn_config_exists",
+      "tests_coverage_ui_testshadcninstaller_test_check_shadcn_config_exists_excluded_lines",
+      "tests_coverage_ui_testshadcninstaller_test_check_shadcn_config_exists_executed_lines",
+      "tests_coverage_ui_testshadcninstaller_test_check_shadcn_config_exists_missing_lines",
+      "tests_coverage_ui_testshadcninstaller_test_check_shadcn_config_exists_summary"
+    ],
+    "51": [
+      "tests_coverage_ui_functions_testshadcninstaller_test_check_shadcn_config_not_exists",
+      "tests_coverage_ui_testshadcninstaller_test_check_shadcn_config_not_exists_excluded_lines",
+      "tests_coverage_ui_testshadcninstaller_test_check_shadcn_config_not_exists_executed_lines",
+      "tests_coverage_ui_testshadcninstaller_test_check_shadcn_config_not_exists_missing_lines",
+      "tests_coverage_ui_testshadcninstaller_test_check_shadcn_config_not_exists_summary"
+    ],
+    "52": [
+      "tests_coverage_ui_functions_testshadcninstaller_test_get_installed_components_empty",
+      "tests_coverage_ui_testshadcninstaller_test_get_installed_components_empty_excluded_lines",
+      "tests_coverage_ui_testshadcninstaller_test_get_installed_components_empty_executed_lines",
+      "tests_coverage_ui_testshadcninstaller_test_get_installed_components_empty_missing_lines",
+      "tests_coverage_ui_testshadcninstaller_test_get_installed_components_empty_summary"
+    ],
+    "53": [
+      "tests_coverage_ui_functions_testshadcninstaller_test_get_installed_components_no_config",
+      "tests_coverage_ui_testshadcninstaller_test_get_installed_components_no_config_excluded_lines",
+      "tests_coverage_ui_testshadcninstaller_test_get_installed_components_no_config_executed_lines",
+      "tests_coverage_ui_testshadcninstaller_test_get_installed_components_no_config_missing_lines",
+      "tests_coverage_ui_testshadcninstaller_test_get_installed_components_no_config_summary"
+    ],
+    "54": [
+      "tests_coverage_ui_functions_testshadcninstaller_test_get_installed_components_with_files",
+      "tests_coverage_ui_testshadcninstaller_test_get_installed_components_with_files_excluded_lines",
+      "tests_coverage_ui_testshadcninstaller_test_get_installed_components_with_files_executed_lines",
+      "tests_coverage_ui_testshadcninstaller_test_get_installed_components_with_files_missing_lines",
+      "tests_coverage_ui_testshadcninstaller_test_get_installed_components_with_files_summary"
+    ],
+    "55": [
+      "tests_coverage_ui_functions_testshadcninstaller_test_init_custom_project_root",
+      "tests_coverage_ui_testshadcninstaller_test_init_custom_project_root_excluded_lines",
+      "tests_coverage_ui_testshadcninstaller_test_init_custom_project_root_executed_lines",
+      "tests_coverage_ui_testshadcninstaller_test_init_custom_project_root_missing_lines",
+      "tests_coverage_ui_testshadcninstaller_test_init_custom_project_root_summary"
+    ],
+    "56": [
+      "tests_coverage_ui_functions_testshadcninstaller_test_init_dry_run",
+      "tests_coverage_ui_testshadcninstaller_test_init_dry_run_excluded_lines",
+      "tests_coverage_ui_testshadcninstaller_test_init_dry_run_executed_lines",
+      "tests_coverage_ui_testshadcninstaller_test_init_dry_run_missing_lines",
+      "tests_coverage_ui_testshadcninstaller_test_init_dry_run_summary"
+    ],
+    "57": [
+      "components_publicationcard",
+      "components_publicationcard_publicationcard",
+      "sections_publicationssection",
+      "sections_publicationssection_publicationssection"
+    ],
+    "58": [
+      "components_simplenav",
+      "components_simplenav_navitems",
+      "components_simplenav_simplenav"
+    ],
+    "59": [
+      "scripts_search",
+      "scripts_search_format_output",
+      "scripts_search_rationale_31"
+    ],
+    "60": [
+      "tests_test_shadcn_add_rationale_104",
+      "tests_test_shadcn_add_testshadcninstaller_test_add_components_no_config"
+    ],
+    "61": [
+      "tests_test_shadcn_add_rationale_112",
+      "tests_test_shadcn_add_testshadcninstaller_test_add_components_already_installed"
+    ],
+    "62": [
+      "tests_test_shadcn_add_rationale_147",
+      "tests_test_shadcn_add_testshadcninstaller_test_add_components_dry_run"
+    ],
+    "63": [
+      "tests_test_shadcn_add_rationale_158",
+      "tests_test_shadcn_add_testshadcninstaller_test_add_components_success"
+    ],
+    "64": [
+      "tests_test_shadcn_add_rationale_195",
+      "tests_test_shadcn_add_testshadcninstaller_test_add_components_npx_not_found"
+    ],
+    "65": [
+      "tests_test_shadcn_add_rationale_205",
+      "tests_test_shadcn_add_testshadcninstaller_test_add_all_components_no_config"
+    ],
+    "66": [
+      "tests_test_shadcn_add_rationale_213",
+      "tests_test_shadcn_add_testshadcninstaller_test_add_all_components_dry_run"
+    ],
+    "67": [
+      "tests_test_shadcn_add_rationale_22",
+      "tests_test_shadcn_add_testshadcninstaller_temp_project"
+    ],
+    "68": [
+      "tests_test_shadcn_add_rationale_223",
+      "tests_test_shadcn_add_testshadcninstaller_test_add_all_components_success"
+    ],
+    "69": [
+      "tests_test_shadcn_add_rationale_240",
+      "tests_test_shadcn_add_testshadcninstaller_test_list_installed_no_config"
+    ],
+    "70": [
+      "tests_test_shadcn_add_rationale_248",
+      "tests_test_shadcn_add_testshadcninstaller_test_list_installed_empty"
+    ],
+    "71": [
+      "tests_test_shadcn_add_rationale_256",
+      "tests_test_shadcn_add_testshadcninstaller_test_list_installed_with_components"
+    ],
+    "72": [
+      "tests_test_shadcn_add_rationale_45",
+      "tests_test_shadcn_add_testshadcninstaller_test_init_default_project_root"
+    ],
+    "73": [
+      "tests_test_shadcn_add_rationale_51",
+      "tests_test_shadcn_add_testshadcninstaller_test_init_custom_project_root"
+    ],
+    "74": [
+      "tests_test_shadcn_add_rationale_56",
+      "tests_test_shadcn_add_testshadcninstaller_test_init_dry_run"
+    ],
+    "75": [
+      "tests_test_shadcn_add_rationale_61",
+      "tests_test_shadcn_add_testshadcninstaller_test_check_shadcn_config_exists"
+    ],
+    "76": [
+      "tests_test_shadcn_add_rationale_66",
+      "tests_test_shadcn_add_testshadcninstaller_test_check_shadcn_config_not_exists"
+    ],
+    "77": [
+      "tests_test_shadcn_add_rationale_71",
+      "tests_test_shadcn_add_testshadcninstaller_test_get_installed_components_empty"
+    ],
+    "78": [
+      "tests_test_shadcn_add_rationale_77",
+      "tests_test_shadcn_add_testshadcninstaller_test_get_installed_components_with_files"
+    ],
+    "79": [
+      "tests_test_shadcn_add_rationale_90",
+      "tests_test_shadcn_add_testshadcninstaller_test_get_installed_components_no_config"
+    ],
+    "80": [
+      "tests_test_shadcn_add_rationale_96",
+      "tests_test_shadcn_add_testshadcninstaller_test_add_components_no_components"
+    ],
+    "81": [
+      "tests_test_tailwind_config_gen_rationale_101",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_add_colors_multiple_times"
+    ],
+    "82": [
+      "tests_test_tailwind_config_gen_rationale_112",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_add_color_palette"
+    ],
+    "83": [
+      "tests_test_tailwind_config_gen_rationale_125",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_add_fonts"
+    ],
+    "84": [
+      "tests_test_tailwind_config_gen_rationale_138",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_add_spacing"
+    ],
+    "85": [
+      "tests_test_tailwind_config_gen_rationale_151",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_add_breakpoints"
+    ],
+    "86": [
+      "tests_test_tailwind_config_gen_rationale_173",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_add_plugins_no_duplicates"
+    ],
+    "87": [
+      "tests_test_tailwind_config_gen_rationale_190",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_recommend_plugins_nextjs"
+    ],
+    "88": [
+      "tests_test_tailwind_config_gen_rationale_197",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_generate_typescript_config"
+    ],
+    "89": [
+      "tests_test_tailwind_config_gen_rationale_20",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_init_default_typescript"
+    ],
+    "90": [
+      "tests_test_tailwind_config_gen_rationale_206",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_generate_javascript_config"
+    ],
+    "91": [
+      "tests_test_tailwind_config_gen_rationale_214",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_generate_config_with_colors"
+    ],
+    "92": [
+      "tests_test_tailwind_config_gen_rationale_223",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_generate_config_with_plugins"
+    ],
+    "93": [
+      "tests_test_tailwind_config_gen_rationale_232",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_validate_config_valid"
+    ],
+    "94": [
+      "tests_test_tailwind_config_gen_rationale_239",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_validate_config_no_content"
+    ],
+    "95": [
+      "tests_test_tailwind_config_gen_rationale_249",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_validate_config_empty_theme"
+    ],
+    "96": [
+      "tests_test_tailwind_config_gen_rationale_259",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_write_config"
+    ],
+    "97": [
+      "tests_test_tailwind_config_gen_rationale_26",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_init_javascript"
+    ],
+    "98": [
+      "tests_test_tailwind_config_gen_rationale_270",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_write_config_creates_content"
+    ],
+    "99": [
+      "tests_test_tailwind_config_gen_rationale_282",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_write_config_invalid_path"
+    ],
+    "100": [
+      "tests_test_tailwind_config_gen_rationale_291",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_full_configuration_typescript"
+    ],
+    "101": [
+      "tests_test_tailwind_config_gen_rationale_31",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_init_framework"
+    ],
+    "102": [
+      "tests_test_tailwind_config_gen_rationale_320",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_full_configuration_javascript"
+    ],
+    "103": [
+      "tests_test_tailwind_config_gen_rationale_37",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_default_output_path_typescript"
+    ],
+    "104": [
+      "tests_test_tailwind_config_gen_rationale_47",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_custom_output_path"
+    ],
+    "105": [
+      "tests_test_tailwind_config_gen_rationale_53",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_base_config_structure"
+    ],
+    "106": [
+      "tests_test_tailwind_config_gen_rationale_64",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_default_content_paths_react"
+    ],
+    "107": [
+      "tests_test_tailwind_config_gen_rationale_81",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_default_content_paths_vue"
+    ],
+    "108": [
+      "tests_test_tailwind_config_gen_rationale_88",
+      "tests_test_tailwind_config_gen_testtailwindconfiggenerator_test_add_colors"
+    ],
+    "109": [
+      "components_terminalmodal"
+    ],
+    "110": [
+      "eslint_config"
+    ],
+    "111": [
+      "postcss_config"
+    ],
+    "112": [
+      "tailwind_config"
+    ],
+    "113": [
+      "vite_config"
+    ]
+  },
+  "cohesion": {
+    "0": 0.08383838383838384,
+    "1": 0.08305647840531562,
+    "2": 0.07549361207897794,
+    "3": 0.05,
+    "4": 0.07936507936507936,
+    "5": 0.08547008547008547,
+    "6": 0.08695652173913043,
+    "7": 0.19047619047619047,
+    "8": 0.09523809523809523,
+    "9": 0.14736842105263157,
+    "10": 0.14736842105263157,
+    "11": 0.14736842105263157,
+    "12": 0.1871345029239766,
+    "13": 0.1323529411764706,
+    "14": 0.16666666666666666,
+    "15": 0.2,
+    "16": 0.23076923076923078,
+    "17": 0.2857142857142857,
+    "18": 0.2,
+    "19": 0.18181818181818182,
+    "20": 0.18181818181818182,
+    "21": 0.18181818181818182,
+    "22": 0.18181818181818182,
+    "23": 0.18181818181818182,
+    "24": 0.18181818181818182,
+    "25": 0.2,
+    "26": 0.2,
+    "27": 0.28888888888888886,
+    "28": 0.2222222222222222,
+    "29": 0.25,
+    "30": 0.25,
+    "31": 0.2857142857142857,
+    "32": 0.2857142857142857,
+    "33": 0.3333333333333333,
+    "34": 0.4,
+    "35": 0.4,
+    "36": 0.5,
+    "37": 0.4,
+    "38": 0.4,
+    "39": 0.4,
+    "40": 0.4,
+    "41": 0.4,
+    "42": 0.4,
+    "43": 0.4,
+    "44": 0.4,
+    "45": 0.4,
+    "46": 0.4,
+    "47": 0.4,
+    "48": 0.4,
+    "49": 0.4,
+    "50": 0.4,
+    "51": 0.4,
+    "52": 0.4,
+    "53": 0.4,
+    "54": 0.4,
+    "55": 0.4,
+    "56": 0.4,
+    "57": 0.5,
+    "58": 0.6666666666666666,
+    "59": 0.6666666666666666,
+    "60": 1.0,
+    "61": 1.0,
+    "62": 1.0,
+    "63": 1.0,
+    "64": 1.0,
+    "65": 1.0,
+    "66": 1.0,
+    "67": 1.0,
+    "68": 1.0,
+    "69": 1.0,
+    "70": 1.0,
+    "71": 1.0,
+    "72": 1.0,
+    "73": 1.0,
+    "74": 1.0,
+    "75": 1.0,
+    "76": 1.0,
+    "77": 1.0,
+    "78": 1.0,
+    "79": 1.0,
+    "80": 1.0,
+    "81": 1.0,
+    "82": 1.0,
+    "83": 1.0,
+    "84": 1.0,
+    "85": 1.0,
+    "86": 1.0,
+    "87": 1.0,
+    "88": 1.0,
+    "89": 1.0,
+    "90": 1.0,
+    "91": 1.0,
+    "92": 1.0,
+    "93": 1.0,
+    "94": 1.0,
+    "95": 1.0,
+    "96": 1.0,
+    "97": 1.0,
+    "98": 1.0,
+    "99": 1.0,
+    "100": 1.0,
+    "101": 1.0,
+    "102": 1.0,
+    "103": 1.0,
+    "104": 1.0,
+    "105": 1.0,
+    "106": 1.0,
+    "107": 1.0,
+    "108": 1.0,
+    "109": 1.0,
+    "110": 1.0,
+    "111": 1.0,
+    "112": 1.0,
+    "113": 1.0
+  },
+  "gods": [
+    {
+      "id": "tests_coverage_ui_summary_covered_lines",
+      "label": "covered_lines",
+      "degree": 43
+    },
+    {
+      "id": "tests_coverage_ui_summary_num_statements",
+      "label": "num_statements",
+      "degree": 43
+    },
+    {
+      "id": "tests_coverage_ui_summary_percent_covered",
+      "label": "percent_covered",
+      "degree": 43
+    },
+    {
+      "id": "tests_coverage_ui_summary_percent_covered_display",
+      "label": "percent_covered_display",
+      "degree": 43
+    },
+    {
+      "id": "tests_coverage_ui_summary_missing_lines",
+      "label": "missing_lines",
+      "degree": 43
+    },
+    {
+      "id": "tests_coverage_ui_summary_excluded_lines",
+      "label": "excluded_lines",
+      "degree": 43
+    },
+    {
+      "id": "tests_test_tailwind_config_gen_testtailwindconfiggenerator",
+      "label": "TestTailwindConfigGenerator",
+      "degree": 35
+    },
+    {
+      "id": "tests_test_shadcn_add_testshadcninstaller",
+      "label": "TestShadcnInstaller",
+      "degree": 26
+    },
+    {
+      "id": "scripts_tailwind_config_gen_tailwindconfiggenerator",
+      "label": "TailwindConfigGenerator",
+      "degree": 24
+    },
+    {
+      "id": "tests_coverage_ui_tailwind_config_gen_py_functions",
+      "label": "functions",
+      "degree": 20
+    }
+  ],
+  "surprises": [
+    {
+      "source": "str",
+      "target": "TailwindConfigGenerator",
+      "source_files": [
+        ".agents/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py",
+        ".agents/skills/ui-styling/scripts/tailwind_config_gen.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities; peripheral node `str` unexpectedly reaches hub `TailwindConfigGenerator`"
+    },
+    {
+      "source": "generate_cip_set()",
+      "target": "get_cip_brief()",
+      "source_files": [
+        ".agents/skills/design/scripts/cip/generate.py",
+        ".agents/skills/design/scripts/cip/core.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "TestShadcnInstaller",
+      "target": "ShadcnInstaller",
+      "source_files": [
+        ".agents/skills/ui-styling/scripts/tests/test_shadcn_add.py",
+        ".agents/skills/ui-styling/scripts/shadcn_add.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "TestGeneratedConfigIsValidJs",
+      "target": "TailwindConfigGenerator",
+      "source_files": [
+        ".agents/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py",
+        ".agents/skills/ui-styling/scripts/tailwind_config_gen.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "TestTailwindConfigGenerator",
+      "target": "TailwindConfigGenerator",
+      "source_files": [
+        ".agents/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py",
+        ".agents/skills/ui-styling/scripts/tailwind_config_gen.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `TestTailwindConfigGenerator` connect `Community 28` to `Community 0`, `Community 18`, `Community 81`, `Community 82`, `Community 83`, `Community 84`, `Community 85`, `Community 86`, `Community 87`, `Community 88`, `Community 89`, `Community 90`, `Community 91`, `Community 92`, `Community 93`, `Community 94`, `Community 95`, `Community 96`, `Community 97`, `Community 98`, `Community 99`, `Community 100`, `Community 101`, `Community 102`, `Community 103`, `Community 104`, `Community 105`, `Community 106`, `Community 107`, `Community 108`?",
+      "why": "High betweenness centrality (0.016) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `functions` connect `Community 5` to `Community 38`, `Community 39`, `Community 40`, `Community 41`, `Community 42`, `Community 43`, `Community 44`, `Community 13`, `Community 45`, `Community 46`, `Community 47`, `Community 20`, `Community 21`, `Community 22`, `Community 23`?",
+      "why": "High betweenness centrality (0.013) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `TailwindConfigGenerator` connect `Community 0` to `Community 18`, `Community 28`?",
+      "why": "High betweenness centrality (0.012) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `Resolve token reference like {primitive.color.ocean-blue.500} to hex value.`, `Load colors from assets/design-tokens.json for overlay gradients.      Resolves`, `Load background configuration from CSV.` to the rest of the system?",
+      "why": "396 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.08383838383838384 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.08305647840531562 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 2` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.07549361207897794 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

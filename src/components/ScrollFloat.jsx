@@ -61,20 +61,17 @@ const ScrollFloat = ({
       gsap.fromTo(
         charElements,
         {
-          willChange: "opacity, transform",
+          willChange: "opacity, transform, filter",
           opacity: 0,
-          yPercent: 120,
-          scaleY: 2.3,
-          scaleX: 0.7,
-          transformOrigin: "50% 0%",
+          yPercent: 80,
+          filter: "blur(6px)",
         },
         {
           duration: dur,
-          ease,
+          ease: "expo.out",
           opacity: 1,
           yPercent: 0,
-          scaleY: 1,
-          scaleX: 1,
+          filter: "blur(0px)",
           stagger: stag,
           scrollTrigger: stBase,
         }

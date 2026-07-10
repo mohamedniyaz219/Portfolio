@@ -42,7 +42,7 @@ export default function ContactSection() {
   }
 
   return (
-    <section id="contact" className="section-full contact-section section-alt">
+    <section id="contact" className="section contact-section section-alt">
       <div className="container">
         <SectionHeading>Contact</SectionHeading>
         <div className="contact-grid">
