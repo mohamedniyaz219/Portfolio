@@ -67,7 +67,7 @@
   --shadow-neo-sm-hover-lg: 5px 5px 12px rgba(163, 177, 198, 0.6), -5px -5px 12px rgba(255, 255, 255, 0.6);
 }
 
-html, body, #root { margin: 0; padding: 0; font-family: var(--font-body); background: var(--color-bg); color: var(--color-text); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; transition: background 0.3s ease, color 0.3s ease; }
+html, body, #root { margin: 0; padding: 0; font-family: var(--font-body); background: var(--color-bg); color: var(--color-text); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; transition: background 0.3s ease, color 0.3s ease; overflow-x: hidden; }
 body { line-height: 1.48; }
 
 h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: 700; line-height: 1.15; margin: 0 0 .75em; color: var(--color-text); }
@@ -946,3 +946,36 @@ html { scroll-behavior: smooth; }
   }
 }
 
+/* ── Xbox Model Container ── */
+.xbox-model-wrapper {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 300px;
+  height: 300px;
+  z-index: 50;
+  transform-origin: bottom right;
+  transition: transform 0.3s ease;
+}
+
+@media (max-width: 1024px) {
+  .xbox-model-wrapper {
+    transform: scale(0.9);
+  }
+}
+
+@media (max-width: 768px) {
+  .xbox-model-wrapper {
+    transform: scale(0.8);
+    bottom: -10px;
+    right: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .xbox-model-wrapper {
+    transform: scale(0.75);
+    bottom: -40px;
+    right: 5px;
+  }
+}

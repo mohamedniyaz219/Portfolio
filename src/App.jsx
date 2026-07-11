@@ -39,6 +39,7 @@ import PublicationsSection from "./sections/PublicationsSection.jsx";
 import CertificationsSection from "./sections/CertificationsSection.jsx";
 import WorksSection from "./sections/WorksSection.jsx";
 import Footer from "./components/Footer.jsx";
+import XboxModel from "./components/XboxModel.jsx";
 
 function App() {
   const [showAboutAnim, setShowAboutAnim] = useState(false);
@@ -196,29 +197,34 @@ function App() {
   return (
     <div style={{ paddingTop: "var(--nav-height)", minHeight: "100vh" }}>
       <SimpleNav />
-      <HeroSection />
-      <AboutSection aboutRef={aboutRef} showAboutAnim={showAboutAnim} />
-      <SkillsSection skills={skills} />
-      <ExperienceSection
-        experiences={experiences}
-        loopLogos={loopLogos}
-        onSelectExperience={(idx) => openExp(idx)}
-      />
-      <ExperienceTerminal
-        open={openExpIdx >= 0}
-        onClose={closeExp}
-        exp={experiences[openExpIdx] || {}}
-      />
-      <WorksSection />
-      <ProjectsSection
-        projects={projects}
-        tagIconMap={tagIconMap}
-        tagColorMap={tagColorMap}
-      />
-      <PublicationsSection publications={publications} />
-      <CertificationsSection certifications={certifications} />
+      <div style={{ position: 'relative' }}>
+        <HeroSection />
+        <AboutSection aboutRef={aboutRef} showAboutAnim={showAboutAnim} />
+        <SkillsSection skills={skills} />
+        <ExperienceSection
+          experiences={experiences}
+          loopLogos={loopLogos}
+          onSelectExperience={(idx) => openExp(idx)}
+        />
+        <ExperienceTerminal
+          open={openExpIdx >= 0}
+          onClose={closeExp}
+          exp={experiences[openExpIdx] || {}}
+        />
+        <WorksSection />
+        <ProjectsSection
+          projects={projects}
+          tagIconMap={tagIconMap}
+          tagColorMap={tagColorMap}
+        />
+        <PublicationsSection publications={publications} />
+        <CertificationsSection certifications={certifications} />
+        
+        <XboxModel />
+      </div>
+      
       <ContactSection />
-
+      
       <Footer />
     </div>
   );

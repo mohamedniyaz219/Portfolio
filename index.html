@@ -8,9 +8,49 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <title>Mohamed Niyaz - Portfolio</title>
+    <style>
+      body {
+        margin: 0;
+        background-color: #050505;
+      }
+      #initial-loader {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        width: 100vw;
+        background-color: #050505;
+        gap: 16px;
+      }
+      .loader-logo {
+        width: 80px;
+        height: 80px;
+        animation: pulse 1.5s infinite ease-in-out;
+      }
+      .loading-text {
+        color: rgba(255, 255, 255, 0.7);
+        font-family: 'Outfit', 'Inter', sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        animation: pulse 1.5s infinite ease-in-out;
+      }
+      @keyframes pulse {
+        0% { transform: scale(0.9); opacity: 0.5; }
+        50% { transform: scale(1.1); opacity: 1; }
+        100% { transform: scale(0.9); opacity: 0.5; }
+      }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div id="initial-loader">
+        <img src="/src/assets/logo.svg" alt="Loading..." class="loader-logo" />
+        <div class="loading-text">Loading</div>
+      </div>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
