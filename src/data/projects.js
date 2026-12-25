@@ -1,5 +1,40 @@
 export const projects = [
   {
+    title: "Ilmify",
+    desc: "Ilmify LMS is a multi-tenant RBAC SaaS application. Contributed by building multiple modules and implementing a dynamic role system.",
+    tags: ["React", "Express", "JavaScript", "Node.js", "PostgreSQL"],
+    demo: "https://ilmify.app/",
+    image: `${import.meta.env.BASE_URL}ilmify-hero-1-1.png`,
+  },
+  {
+    title: "Namma Sports Club",
+    desc: "Freelance sports booking platform for a multi-sport coaching club in Bangalore, covering programs, coaches, facilities, schedules, slot booking, and a staff portal.",
+    tags: ["React", "Express", "JavaScript", "Node.js", "PostgreSQL"],
+    demo: "https://nammasportsclub.com/",
+    image: `${import.meta.env.BASE_URL}nsc.png`,
+  },
+  {
+    title: "Sip Sutra",
+    desc: "Freelance website for a beverage cafe brand in Bangalore, including its founding-partner landing page.",
+    tags: [],
+    demo: "https://sipsutra.co.in/",
+    image: `${import.meta.env.BASE_URL}sipsutra.png`,
+  },
+  {
+    title: "Voice-to-Timesheet Automator",
+    desc: "Automates CRM timesheet logging from natural voice notes (including Tamil). Uses a React dashboard to capture audio, Groq API for transcription and English translation, a local Ollama (Qwen) LLM to extract structured JSON (task, notes, date, in/out times), and Node.js + Frappe API to create tasks and log timesheets automatically.",
+    tags: ["React", "Node.js", "Groq API", "Ollama", "Frappe API"],
+    code: "https://github.com/mohamedniyaz219/Frappe-Timesheet-Autoamtion",
+    image: `${import.meta.env.BASE_URL}voice-to-timesheet.jpg`,
+  },
+  {
+    title: "LinkedIn Content Engine (n8n)",
+    desc: "Automated multi-model AI workflow built with n8n that turns Telegram voice notes into scheduled LinkedIn posts with custom visuals. Uses Groq Whisper-v3 for transcription and English translation, NVIDIA NIM (Llama 3.1) for ghostwriting, Google Sheets for pipeline tracking, and Pollinations.ai (FLUX) for image generation.",
+    tags: ["n8n", "Groq API", "NVIDIA NIM", "FLUX", "Telegram", "Google Sheets"],
+    code: "https://github.com/mohamedniyaz219/n8n-Linkedin-Workflows",
+    image: `${import.meta.env.BASE_URL}n8n-linkedin-workflow.jpg`,
+  },
+  {
     title: "Survailance.io",
     desc: "RBAC Crowd anomaly detection system using computer vision and machine learning with multitenant support. Detects anomalies in real time video feeds and sends alerts to Responders/Admin in both web and mobile applications. Built with React, Express, Node.js, PostgreSQL, Python and Yolo.",
     tags: ["React", "Express", "JavaScript", "Node.js", "PostgreSQL", "Python", "Yolo"],
